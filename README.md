@@ -3,7 +3,7 @@
 纯本地、离线的随机密码生成器。纯 Android Framework（无 AndroidX、无第三方库），
 Android 5.0（API 21）及以上可安装。
 
-- 安装包：`output/PassGen.apk`（签名版，versionName 5.5 / versionCode 29）
+- 安装包：仓库根目录 `PassGen-5.5.apk`，或本地构建输出 `output/PassGen.apk`（签名版，versionName 5.5 / versionCode 29）
 - 构建：不使用 Gradle，`aapt2 → javac → d8 → zipalign → apksigner`
 - 随机源：`java.security.SecureRandom`（CSPRNG），无取模偏差；同批密码自动去重
 - 隐私：无网络权限，密码只在内存与剪贴板中
@@ -27,6 +27,12 @@ Android 5.0（API 21）及以上可安装。
 | 生成历史 | 本次运行最近 40 条，点按复制、一键清空（不落盘） |
 | 结果展示 | 排版自适应；字号可自定义 12–36sp；方向 上下/左右；左右翻页每页偶数；点密码即复制 |
 | 其他 | 熵与五档强度、排除易混淆、禁止相邻重复、整串不重复、首位字母、错误提示 |
+
+## GitHub
+
+https://github.com/LJ6776/PassGen
+
+仓库根目录提供 `PassGen-5.5.apk` 直接下载安装；源码、构建脚本、文档、keystore 均在仓库中。
 
 ## 目录结构
 
